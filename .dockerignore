@@ -1,0 +1,13 @@
+node_modules
+dist
+build
+coverage
+auth_info_baileys
+data
+.git
+.playwright-cli
+.aistudio
+.env
+.env.*
+!.env.example
+*.log
